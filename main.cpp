@@ -18,7 +18,7 @@ using namespace std;
 
 int main()
 {
-cout << "Welcome to XXX SHOPPING CENTER" << endl;
+cout << "Welcome to THE SHOPPING CENTER" << endl;
 
 Item items[10];
 ShoppingCart<Item> cart;

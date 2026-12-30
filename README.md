@@ -14,7 +14,7 @@ The application lets a user add items (name, unit price, quantity) to a shopping
 
 ## Example
 
-Welcome to XXX SHOPPING CENTER
+Welcome to THE SHOPPING CENTER
 Enter the item you selected as the following order:
 name unitPrice quantity
 (Name can not contain any space. Otherwise errors happen!)

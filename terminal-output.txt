@@ -1,7 +1,7 @@
 Script started on Tue 24 Jan 2023 08:35:54 PM CST
 ]0;gx6174jg@csci4:~/PROJECT_1[?1034h[gx6174jg@csci4 PROJECT_1]$ g++ Bag.cpp Item.cpp ShoppingCart.cpp main.cpp
 ]0;gx6174jg@csci4:~/PROJECT_1[gx6174jg@csci4 PROJECT_1]$ ./a.out
-Welcome to XXX SHOPPING CENTER.
+Welcome to THE SHOPPING CENTER.
 Enter the item you selected as the following order:
 name unitPrice quantity
 (Name can not contain any space. Otherwise errors happen!)
@@ -63,5 +63,5 @@ Shoe $99.99 1
 iphone_case $25.5 3
 Towel $9.99 2
 The total charge is $236.45
-Thanks for shopping in XXX SHOPPING CENTER.
+Thanks for shopping in THE SHOPPING CENTER.
 ---------------------------------------------------
