@@ -2,7 +2,7 @@
 #define SHOPPINGCART_H
 
 #include "Bag.h"
-#include "item.h"
+#include "Item.h"
 
 #include <iostream>
 #include <iomanip>
@@ -20,5 +20,7 @@ class ShoppingCart : public Bag<ItemType>
         bool add(Item newItem);
         bool remove(Item anItem);
 };
+
+#include "ShoppingCart.cpp"
 
 #endif

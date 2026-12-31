@@ -32,7 +32,7 @@ cart.add(items[0]);
 
 cout << "The shopping cart contains: " << endl;
 
-cout << items[0];
+cout << items[0] << endl;
 
 cout << "The total price of the order is " << cart.getTotalPrice() << endl;
 

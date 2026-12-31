@@ -11,54 +11,36 @@
 
 using namespace std;
 
-Item::Item() {
-
+Item::Item() : name_of_item(""), unit_price_of_item(0), quantity_of_item(0) {
 }
 
-Item::Item(string n, double p, int q) {
-name = n;
-price = p;
-quantity = q;
+Item::Item(string n, double p, int q) : name_of_item(n), unit_price_of_item(p), quantity_of_item(q) {
 }
 
 // Setters
-void Item::setName(string n) {
-name = n;
+void Item::setItem_name(string n) {
+name_of_item = n;
 }
-void Item::setPrice(double p) {
-price = p;
+void Item::setItem_price(double p) {
+unit_price_of_item = p;
 }
-void Item::setQuantity(int q) {
-quantity = q;
+void Item::setItem_quantity(int q) {
+quantity_of_item = q;
 }
 
 // Getters
-string Item::getName() {
-return name;
+string Item::getItem_name() {
+return name_of_item;
 }
-double Item::getPrice() {
-return price;
+double Item::getItem_price() {
+return unit_price_of_item;
 }
-int Item::getQuantity() {
-return quantity;
-}
-
-// Definition of the friend function
-istream& operator >>(istream& ins, Item& target)
-{
-ins >> target.name >> target.price >> target.quantity;
-
-return ins;
+int Item::getItem_quantity() {
+return quantity_of_item;
 }
 
-// Definition of non-member functions
-// << & == operator overloading
-bool operator ==(Item& i1, Item& i2) {
-return (i1.getName()==i2.getName() && i1.getPrice()==i2.getPrice()
-&& i1.getQuantity()==i2.getQuantity());
-
-}
-
-Item operator <<(ostream& os, Item& source) {
-os << source.getName() << " " << source.getPrice() << " " <<source.getQuantity() << endl;
+// Two items are equal when name, price and quantity all match
+bool operator==(Item i1, Item i2) {
+return (i1.getItem_name() == i2.getItem_name() && i1.getItem_price() == i2.getItem_price()
+&& i1.getItem_quantity() == i2.getItem_quantity());
 }

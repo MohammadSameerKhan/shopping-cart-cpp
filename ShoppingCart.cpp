@@ -1,5 +1,4 @@
-#include "shoppingCart.h"
-#include "Bag.h"
+#include "ShoppingCart.h"
 using namespace std;
 
 template <class ItemType>

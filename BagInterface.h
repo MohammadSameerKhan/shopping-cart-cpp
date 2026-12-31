@@ -58,3 +58,6 @@ are in this bag.
 @return A vector containing all the entries in the bag. */
 virtual vector<ItemType> toVector() const = 0;
 }; // end BagInterface
+
+
+#endif

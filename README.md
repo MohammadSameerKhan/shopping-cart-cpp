@@ -1,6 +1,6 @@
 # Shopping cart
 
-A C++ shopping cart for a data structures class. You enter items with a name, unit price and quantity, and it prints the cart and the total.
+A C++ shopping cart for a data structures class. You enter an item with a name, unit price and quantity, and it prints the item and the total.
 
 The cart is built on a Bag class that I wrote as a template.
 
@@ -8,7 +8,7 @@ The cart is built on a Bag class that I wrote as a template.
 - `Bag`: an array-based bag
 - `Item`: one product, with input, output and equality operators
 - `ShoppingCart`: extends Bag and keeps a running total
-- `main.cpp`: asks for items and prints the result
+- `main.cpp`: asks for an item and prints the result
 
 ## Example
 
